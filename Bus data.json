@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "title": "9 จุดจอดหลักอำเภอพระพุทธบาท และจุดสิ้นสุดปลายทาง",
+    "hub_stop_id": 10,
+    "hub_name": "หน้าตลาดจอมพล ป."
+  },
+  "main_stops": [
+    {
+      "stop_id": 8,
+      "name": "วัดถ้ำกระบอก",
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": ["แยกพุแค", "หน้าตลาดจอมพล ป."],
+        "motorcycle_taxi": null
+      }
+    },
+    {
+      "stop_id": 9,
+      "name": "รพ.พระพุทธบาท",
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": ["รอบวัดพระพุทธบาทฯ", "ชุมชนรอบนอก", "แยกพุแค"],
+        "motorcycle_taxi": "ซอย, หมู่บ้าน, ตลาด, โรงเรียน (รัศมี 1–5 กม.)"
+      }
+    },
+    {
+      "stop_id": 10,
+      "name": "หน้าตลาดจอมพล ป.",
+      "is_hub": true,
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": ["แยกพุแค", "รอบวัดพระพุทธบาทฯ", "ต.ธารเกษม", "ต.ขุนโขลน"],
+        "motorcycle_taxi": "ซอย, หมู่บ้าน, สถานที่ราชการ (รัศมี 1–5 กม.)"
+      }
+    },
+    {
+      "stop_id": 11,
+      "name": "สภ.พระพุทธบาท",
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": ["รอบวัดพระพุทธบาทฯ", "ชุมชนรอบนอก"],
+        "motorcycle_taxi": "เขตวัดพระพุทธบาท ราชวรมหาวิหาร / ซอยใกล้เคียง (รัศมี 1–5 กม.)"
+      }
+    },
+    {
+      "stop_id": 12,
+      "name": "ร.ร.สุธีวิทยา",
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": ["หน้าตลาดจอมพล ป.", "ชุมชนรอบนอก"],
+        "motorcycle_taxi": "ซอย, หมู่บ้าน, ตลาด (รัศมี 1–5 กม.)"
+      }
+    },
+    {
+      "stop_id": 13,
+      "name": "ตรงข้ามฮอนด้าพระพุทธบาท",
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": null,
+        "motorcycle_taxi": null
+      }
+    },
+    {
+      "stop_id": 14,
+      "name": "วัดสระลำไย",
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": null,
+        "motorcycle_taxi": null
+      }
+    },
+    {
+      "stop_id": 15,
+      "name": "โรงเกลือพระพุทธบาท",
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": null,
+        "motorcycle_taxi": "หมู่บ้าน/ชุมชนใกล้เคียง (วินย่อยหน้าทางเข้าตลาด)"
+      }
+    },
+    {
+      "stop_id": 16,
+      "name": "วัดนายาว",
+      "destinations": {
+        "minibus_watcharin": { "north": "บขส.ลพบุรี", "south": "หมอชิต 2 (กทม.)" },
+        "van_124": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "local_bus": { "north": "บขส.ลพบุรี", "south": "บขส.สระบุรี" },
+        "songthaew": null,
+        "motorcycle_taxi": null
+      }
+    }
+  ]
+}
